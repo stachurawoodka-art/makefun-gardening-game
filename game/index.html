@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunvale Garden — 12 Crops, 4 Seasons, 3 Tools, 7-Day Market Week</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #c8e6c9; }
+  #game { position: fixed; inset: 0; margin: auto; display: block; touch-action: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  #errors { display: none; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Sunvale Garden: plant, water and harvest 12 crops across 4 seasons"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<pre id="errors" aria-hidden="true"></pre>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
